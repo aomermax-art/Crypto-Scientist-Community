@@ -1,0 +1,3 @@
+# Contributing
+Thanks for helping improve the synthetic research tools. Open an issue describing the problem, expected behavior, reproducible setup and a proposed test. For scientific changes, specify the hypothesis, competing explanation, falsifier, and uncertainty; do not retune on evaluation results.
+Submit a small PR with offline tests. Never include raw financial market data, passwords, private code or paths, protected evaluator data, paid services or real order execution. We review proposals without granting access to the private production installation. The maintainer must independently review changes before any adoption. Code is licensed under MIT.
