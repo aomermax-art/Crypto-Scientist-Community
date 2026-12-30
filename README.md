@@ -21,3 +21,14 @@ This demonstration tests hourly experiment scheduling, atomic checkpoints, resum
 Please open an issue first with a reproducible example or a small suggested change. Keep contributions local, synthetic, and **PAPER ONLY**. No API keys, personal/private files, market data, protected evaluations, live trading, paid services, or weakening of safety controls.
 
 See CONTRIBUTING.md. License: MIT. Volunteer participation is optional; no investment, fees, or funding is requested.
+
+## Research roadmap update — 30 December 2026
+
+The research direction now includes competing causal explanations, evidence selection, uncertainty calibration, failure-aware memory and independently checked experimental handoffs. These ideas remain research candidates: this community demonstration has not independently established market prediction, scientific autonomy or profitability. The community repository remains synthetic-only.
+
+### New volunteer review priorities
+- Propose small synthetic counterexamples for causal confusion, confounding and missing information.
+- Suggest tests for calibration, stale memory, duplicate experiments and safe abstention.
+- Review fault recovery and the separation between research decisions and independent evaluation.
+
+Please submit a reproducible synthetic example, no live data or credentials. No paid services or real orders. Do not weaken safety checks or claim success without independent results.
